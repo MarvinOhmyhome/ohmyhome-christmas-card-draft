@@ -461,6 +461,18 @@ const esc = v => String(v).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>
 const cache = {};
 const img = src => cache[src] || (cache[src] = new Promise((ok,no) => { const i = new Image(); i.decoding = 'async'; i.onload = () => ok(i); i.onerror = no; i.src = src; }));
 const full = d => img(`scenes/${d.id}.webp?v=g1`), small = d => img(`scenes/${d.id}-s.webp?v=g1`);
+let PAPER = null, PAPER_L = null;
+/* Paper texture for the coloured part of the card. Dark and mid papers get soft-light grain; light papers get a gentle multiply. */
+function lightPaper(im){ const cn = document.createElement('canvas'); cn.width = im.width; cn.height = im.height; const x = cn.getContext('2d'); x.drawImage(im,0,0);
+  const p = x.getImageData(0,0,cn.width,cn.height), a = p.data; for(let i=0;i<a.length;i+=4){ const v = Math.max(0, Math.min(255, PAPER_K.lb + (a[i]-128)*PAPER_K.lg)); a[i]=a[i+1]=a[i+2]=v; } x.putImageData(p,0,0); return cn; }
+const PAPER_K = {dark: .5, lb: 251, lg: .4};
+const lum = hex => { const n = parseInt(hex.slice(1),16), r=(n>>16&255)/255, g=(n>>8&255)/255, b=(n&255)/255; return .2126*r+.7152*g+.0722*b; };
+function paperTexture(c, d){
+  if(!PAPER) return; c.save();
+  if(lum(d.paper) > .7){ c.globalCompositeOperation = 'multiply'; c.drawImage(PAPER_L,0,0,W,1350); }
+  else { c.globalCompositeOperation = 'overlay'; c.globalAlpha = PAPER_K.dark; c.drawImage(PAPER,0,0,W,1350); }
+  c.restore();
+}
 let logos = {}; let sel = 0; let cardBlob = null; let timer = 0; let named = false;
 try { const k = D.findIndex(d => d.id === localStorage.getItem('omh-xmas-card')); if (k >= 0) sel = k; } catch(e) {}
 
@@ -502,7 +514,7 @@ function mcTint(col){
 }
 function drawCard(c, d, scene, to, from, msg){
   const X = 84, MW = W - 2*X, cx = W/2, k = scene.naturalWidth / W;
-  c.fillStyle = d.paper; c.fillRect(0,0,W,1350);
+  c.fillStyle = d.paper; c.fillRect(0,0,W,1350); paperTexture(c, d);
   c.save(); c.beginPath(); c.roundRect(48,46,984,700,30); c.clip(); c.drawImage(scene,0,0,W*k,768*k,48,46,984,700); c.restore();
   const lg = logos[d.logo], lw = 164, lh = lw * lg.height / lg.width, ly = 1350 - 64 - lh;
   c.textAlign = 'center'; c.textBaseline = 'alphabetic';
@@ -652,6 +664,7 @@ $('save').addEventListener('click', async () => {
   try { await waitFonts(); } catch(e) {}
   const [o,w] = await Promise.all([img('logo-orange.png'), img('logo-white.png')]);
   try { MC.img = await img('merry-christmas.png'); } catch(e) {}
+  try { PAPER = await img('paper.webp'); PAPER_L = lightPaper(PAPER); } catch(e) { PAPER = null; }
   logos = {o, w};
   render();
   const heroIdx = ['windows','dinner','gift'].map(id => D.findIndex(d => d.id === id));
