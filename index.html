@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who made your house a home</title>
+<meta name="claude:search" content="An Ohmyhome Christmas e-card website. Visitors pick one of fifteen illustrated cards, add the name of someone who made their house feel like home this year, and send it on WhatsApp or save it. Warm cream and orange pages with a family photo hero, a step-by-step guide, a card gallery and a short story about home, like a festive brand microsite.">
+<meta name="description" content="Thank the people who made your house a home this year with a free Christmas card from Ohmyhome. Pick one of 15 designs, add their name and send it on WhatsApp.">
+<meta name="theme-color" content="#E86225">
+<meta name="robots" content="noindex, nofollow">
+<!-- Link preview. OG_URL: before launch, change og-image.jpg below to its full address, e.g. https://www.ohmyhome.com/christmas/og-image.jpg, and add <meta property="og:url" content="the page address">. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ohmyhome">
+<meta property="og:title" content="Who made your house a home this year?">
+<meta property="og:description" content="Send them a free Christmas card. Pick a design, add their name and share it on WhatsApp.">
+<meta property="og:url" content="https://marvinohmyhome.github.io/ohmyhome-christmas-card-draft/">
+<meta property="og:image" content="https://marvinohmyhome.github.io/ohmyhome-christmas-card-draft/og-image.jpg?v=g1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Three hand-painted Ohmyhome Christmas cards on an orange background">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/PlusJakartaSans-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Brand fonts. IvyPresto Display comes from Ohmyhome's Adobe Fonts web project (hjv7goo). Fraunces only stands in where Adobe Fonts can't load, such as Claude's preview. -->
+<link rel="stylesheet" href="https://use.typekit.net/hjv7goo.css">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Plus Jakarta Sans";src:url(fonts/PlusJakartaSans-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Plus Jakarta Sans";src:url(fonts/PlusJakartaSans-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Plus Jakarta Sans";src:url(fonts/PlusJakartaSans-700.woff2) format("woff2");font-weight:600 700;font-display:swap}
+@font-face{font-family:"Plus Jakarta Sans";src:url(fonts/PlusJakartaSans-800.woff2) format("woff2");font-weight:800;font-display:swap}
+</style>
+<style>
+/* VOICE occasion: warm, friendly, professional; a brand gift, not an ad
+   IDEA a Christmas card shop run by Ohmyhome: cards on display, pick one, write a name, hand it over
+   PICTURE a warm family photo in the hero (Kling, matched to the new ohmyhome.com banners), then the live card in the maker
+   COLOUR Ohmyhome orange #E86225 and deep orange, warm cream ground, pine green for sending, gold for small accents
+   TYPE Plus Jakarta Sans for all page text, matched to ohmyhome.com/en-sg (headings 700, -0.7px tracking; text colours #263237 / #394347 / #595959). IvyPresto Display (Adobe Fonts hjv7goo) only inside the cards
+   LAYOUT laptop: hero text left on the photo's wall, family right; maker: live card left, panel right; phone: stacked, live card pinned */
+:root{color-scheme:light;--serif:"ivypresto-display","IvyPresto Display",Fraunces,Georgia,serif;--or:#E86225;--ord:#C24E17;--orl:#FDE3D2;--cream:#FFFFFF;--ink:#263237;--text:#394347;--mute:#595959;--line:#E6E8E9;--green:#1F5A43;--gold:#F2BE4E}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+html,body{margin:0;background:var(--cream);color:var(--text)}
+body{font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.in{max-width:1200px;margin:0 auto;padding:0 max(5vw,16px)}
+h1,h2{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:700;letter-spacing:-.02em;color:var(--ink);margin:0;text-wrap:balance}
+h3{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:700;color:var(--ink);margin:0}
+h2{font-size:clamp(28px,3vw,36px);line-height:1.1}
+.lead{font-size:18px;color:var(--text);max-width:56ch;margin:14px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:700 16px/1 "Plus Jakarta Sans",system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.pri{background:var(--or);color:#fff}.pri:hover{background:var(--ord)}
+.sec{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}.sec:hover{background:#FFF0E3}
+.btn svg{width:20px;height:20px;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="background:#263237;color:#fff;font:600 13px/1.4 'Plus Jakarta Sans',system-ui,sans-serif;text-align:center;padding:8px 16px">Draft for internal review. Not live yet. Copy and designs are awaiting approval.</div>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;gap:28px;min-height:68px}
+.top .logo img{height:26px;width:auto;display:block}
+.top nav{display:flex;gap:24px;margin-left:auto}
+.top nav a{text-decoration:none;font-weight:600;font-size:15px;color:var(--mute)}
+.top nav a:hover{color:var(--or)}
+.top .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:820px){.top nav{display:none}.top .btn{margin-left:auto}}
+</style>
+<header class="top">
+  <div class="in">
+    <a class="logo" href="#top" aria-label="Ohmyhome home"><img src="logo-orange.png" alt="Ohmyhome"></a>
+    <nav aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#cards">All 15 cards</a>
+      <a href="#story">Why we made this</a>
+    </nav>
+    <a class="btn pri" href="#make">Make your card</a>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;overflow:hidden;background:#E8D6BF;min-height:clamp(540px,46vw,720px);display:flex;align-items:center}
+.hero-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(242,229,212,.88) 0%,rgba(242,229,212,.7) 30%,rgba(242,229,212,0) 50%);pointer-events:none}
+.hero .in{position:relative;z-index:1;width:100%;padding-top:clamp(40px,6vw,88px);padding-bottom:clamp(40px,6vw,88px)}
+.hero .copy{max-width:400px}
+.hero .copy .lead{max-width:350px}
+@media(min-width:1101px){.hero h1{font-size:clamp(40px,3.6vw,54px)}}
+@media(min-width:1500px){.hero{background:#1E1712}.hero-pic img{left:auto;right:0;width:auto;max-width:none;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 14%);mask-image:linear-gradient(90deg,transparent 0,#000 14%)}}
+.hero h1{font-size:clamp(36px,4.6vw,56px);line-height:1.08;max-width:14ch}
+.hero .lead{color:var(--text)}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .note{margin:18px 0 0;font-size:14px;color:var(--text);display:flex;gap:8px;align-items:center}
+.hero .note svg{width:18px;height:18px;color:var(--green);flex:none}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.spark{position:absolute;color:#FFE7A3;z-index:3}
+@media(max-width:1100px){.hero{display:block;min-height:0;background:var(--cream)}.hero-pic img{position:static;display:block;width:100%;height:auto;max-height:560px;aspect-ratio:1200/806;object-fit:cover;object-position:50% 45%}.hero::after{display:none}.hero .in{padding-top:28px;padding-bottom:40px}.hero .copy{max-width:none}}
+@media(min-width:1101px){.hero{background:#1E1712}.hero::after{background:linear-gradient(90deg,rgba(24,17,12,.9) 0%,rgba(24,17,12,.78) 28%,rgba(24,17,12,.4) 44%,rgba(24,17,12,0) 60%)}.hero h1,.hero .lead,.hero .note{color:#fff}.hero .note svg{color:#8FD3A8}}
+</style>
+<section class="hero" id="top">
+  <picture class="hero-pic">
+    <source media="(max-width:1100px)" srcset="hero/family-m.webp?v=2" width="1200" height="806">
+    <img src="hero/family.webp?v=2" srcset="hero/family-1600.webp?v=2 1600w, hero/family.webp?v=2 2400w" sizes="100vw" width="2400" height="1015" fetchpriority="high"
+      alt="A daughter shows her parents a Christmas greeting on her phone at home. Her mother, hand on her heart, smiles with happy tears as her father leans in.">
+  </picture>
+  <div class="in">
+    <div class="copy">
+      <h1>Who made your house a home this year?</h1>
+      <p class="lead">Thank them with a Christmas card. Choose one of 15 illustrated designs, add their name and send it on WhatsApp. It's free and takes about a minute.</p>
+      <div class="acts">
+        <a class="btn pri" href="#make">Make your card</a>
+        <a class="btn sec" href="#cards">See all 15 cards</a>
+      </div>
+      <p class="note"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z M9 12l2 2 4-4"/></svg>No sign-up. Names stay on your device.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.how{padding:clamp(48px,7vw,96px) 0}
+.how .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
+.step{background:#fff;border-radius:22px;padding:26px;box-shadow:inset 0 0 0 1px var(--line)}
+.step .ic{width:60px;height:60px;border-radius:18px;background:var(--orl);color:var(--ord);display:grid;place-items:center;margin-bottom:18px}
+.step .ic svg{width:30px;height:30px}
+.step h3{font-size:18px;font-weight:700;line-height:1.3}
+.step p{margin:8px 0 0;color:var(--text)}
+.step b{color:var(--or);font-weight:700;margin-right:6px}
+@media(max-width:820px){.how .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="how" id="how">
+  <div class="in">
+    <h2>Three steps, one happy WhatsApp</h2>
+    <p class="lead">Made for the people who make home feel like home: parents and grandparents, flatmates, neighbours and helpers.</p>
+    <div class="grid">
+      <article class="step">
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h10l4 4v14H5z M15 3v4h4 M8 17l3-4 2 2 3-4"/></svg></div>
+        <h3><b>1</b>Choose a card</h3>
+        <p>Fifteen illustrated designs, from Christmas dinner by candlelight to a snow globe with a little house inside.</p>
+      </article>
+      <article class="step">
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 20h4L19 9l-4-4L4 16z M13 7l4 4"/></svg></div>
+        <h3><b>2</b>Add their name and a message</h3>
+        <p>Mum, Ah Ma, your flatmate or Jenny next door. Pick a message or write your own.</p>
+      </article>
+      <article class="step">
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3a9 9 0 0 0-7.8 13.4L3 21l4.7-1.2A9 9 0 1 0 12 3z"/></svg></div>
+        <h3><b>3</b>Send it on WhatsApp</h3>
+        <p>On your phone, the card and your message go together. On a computer, save the card and attach it.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.make{background:linear-gradient(180deg,#E86225 0,#D2501A 100%);color:#fff;padding:clamp(48px,7vw,96px) 0}
+.make h2{color:#fff}
+.make .lead{color:#FFE7D6}
+.mk{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start;margin-top:32px}
+.stage{position:sticky;top:88px;display:grid;place-items:center}
+.card{width:min(100%,calc((100svh - 140px) * .8),560px);aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#fff3;box-shadow:0 2px 0 rgba(0,0,0,.08),0 22px 46px rgba(90,30,0,.35)}
+.card img,.card canvas{width:100%;height:100%;display:block}
+.panel{background:#fff;color:var(--text);border-radius:24px;padding:clamp(20px,2.4vw,30px)}
+.panel h3{font-size:18px;font-weight:700;margin:0 0 12px}
+.blk~.blk{margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
+.field{display:grid;gap:6px;margin-bottom:14px}
+.field label{font-weight:700;font-size:15px;color:var(--ink)}
+.field input{font:16px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;padding:12px 14px;border:1.5px solid #D8C3B1;border-radius:12px;background:#fff;color:var(--ink);min-height:48px}
+.field input:focus{outline:3px solid #F7B48F;outline-offset:1px;border-color:var(--or)}
+.field textarea{font:16px/1.45 "Plus Jakarta Sans",system-ui,sans-serif;padding:12px 14px;border:1.5px solid #D8C3B1;border-radius:12px;background:#fff;color:var(--ink);resize:vertical;min-height:76px}
+.field textarea:focus{outline:3px solid #F7B48F;outline-offset:1px;border-color:var(--or)}
+.msgs{border:0;margin:0;padding:0;display:grid;gap:8px}
+.msgs label{display:flex;gap:12px;align-items:flex-start;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer;font-size:15px;line-height:1.4;color:var(--ink);background:#fff;transition:border-color .15s,background .15s}
+.msgs label:hover{border-color:#F2B28E}
+.msgs label:has(input:checked){border-color:var(--or);background:#fff;box-shadow:0 0 0 1px var(--or)}
+.msgs label:has(input:focus-visible){outline:3px solid #F7B48F;outline-offset:1px}
+.msgs input{accent-color:var(--or);width:18px;height:18px;margin:1px 0 0;flex:none}
+.msgs .own{font-weight:700}
+#ownWrap{margin:10px 0 0}
+.count{font-size:13px;color:var(--mute);justify-self:end;margin-top:-4px}
+.hint{font-size:14px;color:var(--mute);margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.chips button{font:600 14px/1 "Plus Jakarta Sans",system-ui,sans-serif;min-height:36px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chips button:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.grid5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.grid5 button{appearance:none;border:0;padding:0;border-radius:12px;cursor:pointer;aspect-ratio:4/5;overflow:hidden;position:relative;background:var(--b);outline-offset:3px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08);transition:transform .15s}
+.grid5 button[hidden]{display:none}
+.grid5 button img{position:absolute;left:7%;top:6%;width:86%;height:auto;aspect-ratio:1080/800;border-radius:6px}
+.grid5 button i{position:absolute;left:24%;right:24%;height:5%;bottom:17%;border-radius:3px;background:var(--t);opacity:.55}
+.grid5 button i+i{bottom:9%;left:34%;right:34%}
+.grid5 button:hover{transform:translateY(-2px)}
+.grid5 button[aria-pressed=true]{outline:3px solid var(--or)}
+.grid5 button:focus-visible{outline:3px solid var(--ink)}
+.picked{margin:12px 0 0;font-size:15px}
+.acts2{display:grid;gap:10px}
+.wa{background:var(--green);color:#fff;border-radius:14px}.wa:hover{background:#174634}
+.save{background:#fff;color:var(--ink);border-radius:14px;box-shadow:inset 0 0 0 1.5px var(--line)}.save:hover{background:#FDE9D9}
+.gift{margin-top:24px;padding:20px;border-radius:18px;background:#fff;box-shadow:inset 0 0 0 1.5px var(--line);display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:start}
+.gift .ic{grid-row:span 2;width:48px;height:48px;border-radius:14px;background:var(--or);color:#fff;display:grid;place-items:center}
+.gift .ic svg{width:26px;height:26px}
+.gift h3{font-size:18px;line-height:1.3;margin:2px 0 0}
+.gift p{margin:0;font-size:15px;line-height:1.5;color:var(--text)}
+[hidden]{display:none!important}
+.gift .btn{grid-column:1/-1;margin-top:12px;width:100%;font-size:15px;padding:0 18px;white-space:nowrap}
+@media(max-width:420px){.gift .btn svg{display:none}}
+@media(min-width:560px){.gift .btn{grid-column:2;width:auto;justify-self:start}}
+.status{min-height:22px;margin:6px 0 0;font-size:14px;color:var(--mute)}
+@media(max-width:820px){
+  .mk{grid-template-columns:minmax(0,1fr)}
+  .stage{top:68px;z-index:5;background:#DD5820;padding:8px 0 12px;margin:0 calc(-1 * max(5vw,16px))}
+  .card{width:min(calc(100% - 2 * max(5vw,16px)),calc(36svh * .8));border-radius:14px;transition:width .2s}
+  body:has(.panel input:focus) .card{width:calc(20svh * .8)}
+}
+</style>
+<section class="make" id="make">
+  <div class="in">
+    <h2>Make your card</h2>
+    <p class="lead">The card updates as you type. When it looks right, send it.</p>
+    <div class="mk">
+      <div class="stage" aria-live="polite">
+        <div class="card" id="card"><img id="preview" alt="Your Christmas card"></div>
+      </div>
+      <div class="panel">
+        <section class="blk">
+          <h3>Who is it for?</h3>
+          <div class="field">
+            <label for="to">Their name</label>
+            <input id="to" maxlength="22" autocomplete="off" value="Mum" enterkeyhint="done">
+            <span class="count" id="toCount"></span>
+          </div>
+          <div class="field">
+            <label for="from">Your name (optional)</label>
+            <input id="from" maxlength="22" autocomplete="off" placeholder="Leave blank to skip" enterkeyhint="done">
+          </div>
+          <p class="hint">Anyone who made home feel like home: Mum, Ah Ma, your flatmate, Jenny next door.</p>
+        </section>
+        <section class="blk">
+          <h3 id="msgTitle">Your message</h3>
+          <fieldset class="msgs" id="msgs" aria-labelledby="msgTitle"></fieldset>
+          <div class="field" id="ownWrap" hidden>
+            <label for="own">Write it here</label>
+            <textarea id="own" maxlength="90" rows="2" placeholder="e.g. thank you for every home-cooked dinner this year."></textarea>
+            <span class="count" id="ownCount">0/90</span>
+          </div>
+        </section>
+        <section class="blk">
+          <h3>Choose a card</h3>
+          <div class="chips" id="chips" role="group" aria-label="Filter cards">
+            <button type="button" data-f="all" aria-pressed="true">All 15</button>
+            <button type="button" data-f="orange" aria-pressed="false">Orange</button>
+            <button type="button" data-f="home" aria-pressed="false">At home</button>
+            <button type="button" data-f="night" aria-pressed="false">Night lights</button>
+            <button type="button" data-f="door" aria-pressed="false">At the door</button>
+          </div>
+          <div class="grid5" id="grid" role="group" aria-label="Card designs"></div>
+          <p class="picked" id="picked"></p>
+        </section>
+        <section class="blk">
+          <h3>Send it</h3>
+          <div class="acts2">
+            <a class="btn wa" id="wa" href="https://wa.me/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+              Send on WhatsApp
+            </a>
+            <button class="btn save" id="save" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>
+              Save the card
+            </button>
+          </div>
+          <p class="status" id="status" role="status"></p>
+          <p class="hint" id="shareNote" hidden></p>
+          <p class="hint">Names stay on your device. Nothing you type is stored or sent to us.</p>
+        </section>
+        <aside class="gift" aria-labelledby="giftTitle">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M4 11h16v9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-9Zm-1-4h18v4H3V7Zm9 0v14M12 7c-1.5-3-5-3.5-5-1.2C7 7 9.5 7 12 7Zm0 0c1.5-3 5-3.5 5-1.2C17 7 14.5 7 12 7Z"/></svg></span>
+          <h3 id="giftTitle">We have more gifts for you</h3>
+          <p>Ever wondered how much your home is worth? We can tell you, for free.</p>
+          <a class="btn pri" id="valuation" href="https://ohmyhome.com/en-sg/homer-evaluation?utm_source=christmas-ecard&amp;utm_medium=referral&amp;utm_campaign=xmas-2026" target="_blank" rel="noopener">Get Free Property Valuation
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.gal{padding:clamp(48px,7vw,96px) 0}
+.gg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:34px}
+.gg figure{margin:0;display:grid;gap:10px}
+.gg canvas{width:100%;height:auto;aspect-ratio:4/5;border-radius:12px;box-shadow:0 10px 24px rgba(80,30,0,.18);background:#EAD9C9}
+.gg figcaption{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;font-weight:600;line-height:1.3}
+.gg figcaption button{flex:none;font:700 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;min-height:34px;padding:0 12px;border-radius:999px;border:1.5px solid var(--or);background:#fff;color:var(--ord);cursor:pointer}
+.gg figcaption button:hover{background:var(--or);color:#fff}
+.gg figcaption button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@media(max-width:1000px){.gg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.gg{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.gg figcaption{flex-direction:column;align-items:flex-start}}
+</style>
+<section class="gal" id="cards">
+  <div class="in">
+    <h2>Fifteen cards for fifteen kinds of home</h2>
+    <p class="lead">Each one is shown with an example name. Pick one and make it yours.</p>
+    <div class="gg" id="gallery"></div>
+  </div>
+</section>
+
+<style>
+.story{padding:0 0 clamp(48px,7vw,96px)}
+.story .box{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#fff;border-radius:28px;overflow:hidden;box-shadow:inset 0 0 0 1px var(--line)}
+.story .pic{background:#D2501A;min-height:360px;position:relative}
+.story .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.story .txt{padding:clamp(28px,4vw,56px)}
+.story p{color:var(--text);font-size:17px;max-width:52ch}
+.story .sig{margin-top:22px;display:flex;align-items:center;gap:14px;color:var(--ink);font-weight:700}
+.story .sig img{height:22px;width:auto}
+@media(max-width:820px){.story .box{grid-template-columns:minmax(0,1fr)}.story .pic{min-height:260px}}
+</style>
+<section class="story" id="story">
+  <div class="in">
+    <div class="box">
+      <div class="pic"><img id="storyPic" src="scenes/door.webp?v=g1" loading="lazy" width="1080" height="800" alt="An orange front door with a wreath, a garland of lights and two small Christmas trees"></div>
+      <div class="txt">
+        <h2>A house becomes a home because of the people in it</h2>
+        <p>All year, we help families find their next home. But walls and keys are only the start. It's the person who cooks the reunion dinner, the neighbour who waters your plants while you're away, the flatmate who leaves the light on for you.</p>
+        <p>Our customers are like our family, so this Christmas we made these cards for you to thank yours.</p>
+        <div class="sig"><img src="logo-orange.png" alt="Ohmyhome"><span>From our family to yours</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cta{background:var(--ink);color:#fff;padding:clamp(44px,6vw,80px) 0;position:relative;overflow:hidden}
+.cta::after{content:"";position:absolute;left:-10vw;top:-40%;width:40vw;height:40vw;border-radius:50%;background:radial-gradient(circle,#E86225,transparent 70%);opacity:.5}
+.cta .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;position:relative;z-index:1}
+.cta h2{color:#fff;max-width:20ch}
+.cta p{color:#D5DCDF;margin:10px 0 0;max-width:46ch}
+footer{background:#1B2427;color:#BFC7CA;padding:44px 0 36px;font-size:14px}
+footer .in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px}
+footer img{height:24px;width:auto;margin-bottom:14px}
+footer p{margin:0;max-width:62ch}
+footer .links{display:flex;flex-wrap:wrap;gap:12px 24px;align-content:start;justify-content:flex-end}
+footer .links a{color:#fff;text-decoration:none;font-weight:600}
+footer .links a:hover{color:#F7B48F}
+footer .social{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+footer .social span{color:#fff;font-weight:700;margin-right:6px}
+footer .social a{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:5px 14px 5px 5px;border-radius:999px;box-shadow:inset 0 0 0 1.5px #3E4C51;transition:background .15s,box-shadow .15s}
+footer .social a i{width:28px;height:28px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
+footer .social a img{width:18px;height:18px;margin:0;object-fit:contain}
+footer .social a:hover{background:#2A3539;box-shadow:inset 0 0 0 1.5px #F7B48F}
+footer .social a:focus-visible{outline:3px solid #F7B48F;outline-offset:2px}
+footer .base{grid-column:1/-1;border-top:1px solid #2E2723;padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(max-width:820px){footer .in{grid-template-columns:minmax(0,1fr)}footer .links{justify-content:flex-start}}
+</style>
+<section class="cta">
+  <div class="in">
+    <div>
+      <h2>Someone made this year feel like home</h2>
+      <p>Let them know before Christmas Eve. It takes about a minute.</p>
+    </div>
+    <a class="btn pri" href="#make">Make their card</a>
+  </div>
+</section>
+<footer>
+  <div class="in">
+    <div>
+      <img src="logo-white.png" alt="Ohmyhome">
+      <p>Ohmyhome is a one-stop-shop property technology platform, operating in Singapore, Malaysia and the Philippines, that provides end-to-end property solutions and services for buying, selling, renting, renovating, and managing properties.</p>
+    </div>
+    <div class="links">
+      <a href="#make">Make a card</a>
+      <a href="#cards">All cards</a>
+      <a href="https://www.ohmyhome.com" target="_blank" rel="noopener">Visit ohmyhome.com</a>
+    </div>
+    <nav class="social" id="social" aria-label="Ohmyhome on social media">
+      <span>Follow Ohmyhome</span>
+      <a href="https://www.instagram.com/ohmyhomesg/" data-network="instagram" target="_blank" rel="noopener"><i aria-hidden="true"><img src="icons/instagram.webp" alt=""></i>Instagram</a>
+      <a href="https://www.facebook.com/ohmyhomesg/" data-network="facebook" target="_blank" rel="noopener"><i aria-hidden="true"><img src="icons/facebook.png" alt=""></i>Facebook</a>
+      <a href="https://www.tiktok.com/@ohmyhomesg" data-network="tiktok" target="_blank" rel="noopener"><i aria-hidden="true"><img src="icons/tiktok.svg" alt=""></i>TikTok</a>
+      <a href="https://www.youtube.com/c/Ohmyhome" data-network="youtube" target="_blank" rel="noopener"><i aria-hidden="true"><img src="icons/youtube.png" alt=""></i>YouTube</a>
+      <a href="https://www.linkedin.com/company/ohmyhome/" data-network="linkedin" target="_blank" rel="noopener"><i aria-hidden="true"><img src="icons/linkedin.svg" alt=""></i>LinkedIn</a>
+    </nav>
+    <div class="base">
+      <span>&copy; 2026 Ohmyhome. Merry Christmas from all of us.</span>
+      <span>Your names stay on your device. We don't store or receive them.</span>
+    </div>
+  </div>
+</footer>
+<canvas id="cv" width="1080" height="1350" hidden></canvas>
+
+<script>
+{
+/* ===== Settings to fill in before launch =====
+   SHARE_URL: the live page address, e.g. 'https://www.ohmyhome.com/christmas'. Every WhatsApp message then invites the next card.
+   Also replace the two OG_URL placeholders in the <head> with the same address (link previews need full addresses). */
+const SHARE_URL = '';
+/* The link inside every sent WhatsApp message. If SHARE_URL is empty it uses this page's own address, except inside a preview frame.
+   Tagged so GA4 counts visits that come from received cards, and which design brought them. */
+function shareLink(design){
+  let base = SHARE_URL, framed = true;
+  try { framed = window.top !== window.self; } catch(e) {}
+  if(!base){ if(framed || location.protocol !== 'https:') return ''; base = location.origin + location.pathname; }
+  try { const u = new URL(base); u.search = ''; u.hash = '';
+    u.searchParams.set('utm_source','whatsapp'); u.searchParams.set('utm_medium','ecard-share'); u.searchParams.set('utm_campaign','xmas-2026'); u.searchParams.set('utm_content', design);
+    return u.toString(); } catch(e) { return ''; }
+}
+
+/* Analytics: events go to window.dataLayer (Google Tag Manager / GA4). Names people type are never sent. */
+const track = (event, params = {}) => { try { (window.dataLayer = window.dataLayer || []).push({event, ...params}); } catch(e) {} };
+
+if(!CanvasRenderingContext2D.prototype.roundRect){ CanvasRenderingContext2D.prototype.roundRect = function(x,y,w,h,r){ this.moveTo(x+r,y); this.arcTo(x+w,y,x+w,y+h,r); this.arcTo(x+w,y+h,x,y+h,r); this.arcTo(x,y+h,x,y,r); this.arcTo(x,y,x+w,y,r); this.closePath(); }; }
+/* IvyPresto Display loads from Ohmyhome's Adobe Fonts web project hjv7goo (link in the head). Its styles: 400, 400 italic, 600 italic, 700, 700 italic. */
+const SERIF = '"ivypresto-display", "IvyPresto Display", Fraunces, Georgia, serif';
+const W = 1080;
+const D = [
+  {id:'dinner', name:'Christmas dinner by candlelight', paper:'#11301F', ink:'#FFF6EC', acc:'#F2C46B', logo:'w', tags:['home']},
+  {id:'baking', name:'Baking together', paper:'#E86225', ink:'#FFFFFF', acc:'#FFE7C2', logo:'w', tags:['orange','home']},
+  {id:'sofa', name:'Sofa full of cousins', paper:'#FFF6EC', ink:'#1F1A17', acc:'#C24E17', logo:'o', tags:['home']},
+  {id:'door', name:'The orange front door', paper:'#C24E17', ink:'#FFFFFF', acc:'#FFE7C2', logo:'w', tags:['orange','door']},
+  {id:'mugs', name:'Two mugs, one heart', paper:'#FFFFFF', ink:'#1F1A17', acc:'#C24E17', logo:'o', tags:['orange','home']},
+  {id:'globe', name:'Home in a snow globe', paper:'#B9461A', ink:'#FFFFFF', acc:'#FFD98A', logo:'w', tags:['orange']},
+  {id:'corridor', name:'Neighbours down the corridor', paper:'#1E1C40', ink:'#FFF6EC', acc:'#F2C46B', logo:'w', tags:['night']},
+  {id:'shoes', name:'Shoes at the door', paper:'#1F5A43', ink:'#FFFFFF', acc:'#F2B84B', logo:'w', tags:['home','door']},
+  {id:'parol', name:'The parol in the window', paper:'#2A1B3D', ink:'#FFFFFF', acc:'#F2B84B', logo:'w', tags:['night']},
+  {id:'village', name:'A little Christmas village', paper:'#E86225', ink:'#FFFFFF', acc:'#FFF0D6', logo:'w', tags:['orange','home']},
+  {id:'gift', name:'A gift on the doorstep', paper:'#FFF6EC', ink:'#1F1A17', acc:'#C8402F', logo:'o', tags:['door']},
+  {id:'shop', name:'Shophouses all lit up', paper:'#E86225', ink:'#FFFFFF', acc:'#FFE7C2', logo:'w', tags:['orange','night']},
+  {id:'windows', name:'Windows that make a tree', paper:'#13283F', ink:'#FFFFFF', acc:'#F6C25B', logo:'w', tags:['night']},
+  {id:'ornament', name:'The home ornament', paper:'#D2501A', ink:'#FFFFFF', acc:'#FFE7C2', logo:'w', tags:['orange']},
+  {id:'tree', name:'The tree and the sleeping cat', paper:'#1F5A43', ink:'#FFFFFF', acc:'#F2B84B', logo:'w', tags:['home']}
+];
+const SAMPLE = ['Mum','Grandpa','Auntie Lin','Mei Mei','Dad','Uncle Raj','Mrs Tan, unit 08','Ah Ma','Kuya Paolo','The neighbours','Wei Jie','My flatmates','Jenny next door','Ate Rosa','Pa'];
+/* Card messages. The first is the default. Each one follows the name on the card ("Mum, you made our house…"). */
+const MSGS = [
+  {id:'home', text:'you made our house feel like home this year.'},
+  {id:'laughter', text:'thank you for filling our home with laughter this year.'},
+  {id:'warmer', text:'our home is warmer because of you.'},
+  {id:'light', text:'thank you for always keeping the light on for us.'},
+  {id:'family', text:'thank you for being family to us this year.'}
+];
+let msgSel = 'home';
+const DEFAULT_MSG = MSGS[0].text;
+const $ = id => document.getElementById(id);
+const esc = v => String(v).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[ch]);
+const cache = {};
+const img = src => cache[src] || (cache[src] = new Promise((ok,no) => { const i = new Image(); i.decoding = 'async'; i.onload = () => ok(i); i.onerror = no; i.src = src; }));
+const full = d => img(`scenes/${d.id}.webp?v=g1`), small = d => img(`scenes/${d.id}-s.webp?v=g1`);
+let logos = {}; let sel = 0; let cardBlob = null; let timer = 0; let named = false;
+try { const k = D.findIndex(d => d.id === localStorage.getItem('omh-xmas-card')); if (k >= 0) sel = k; } catch(e) {}
+
+$('grid').innerHTML = D.map((d,i) => `<button type="button" style="--b:${d.paper};--t:${d.ink}" aria-pressed="${i===sel}" aria-label="${esc(d.name)}" data-i="${i}"><img src="scenes/${d.id}-s.webp?v=g1" alt="" loading="lazy" width="480" height="356"><i></i><i></i></button>`).join('');
+$('gallery').innerHTML = D.map((d,i) => `<figure><canvas width="432" height="540" data-g="${i}" role="img" aria-label="${esc(d.name)}"></canvas><figcaption><span>${esc(d.name)}</span><button type="button" data-use="${i}">Use this</button></figcaption></figure>`).join('');
+
+function fit(c, text, font, size, min, maxW){ while(size > min){ c.font = font.replace('#', size); if(c.measureText(text).width <= maxW) break; size -= 2; } c.font = font.replace('#', size); return size; }
+const clean = v => v.replace(/\s+/g,' ').trim();
+
+function lineSets(words, n){
+  if(n === 1) return [[words.join(' ')]];
+  const out = [];
+  for(let i=1;i<=words.length-n+1;i++) for(const rest of lineSets(words.slice(i), n-1)) out.push([words.slice(0,i).join(' '), ...rest]);
+  return out;
+}
+function layoutBody(c, text, MW){
+  const words = text.split(' '), minN = words.length >= 5 ? 2 : 1;
+  for(let size = 50; size >= 36; size -= 2){
+    c.font = `400 ${size}px ${SERIF}`;
+    for(let n = minN; n <= Math.min(3, words.length); n++){
+      let best = null, bw = 1e9, bd = 1e9;
+      for(const ls of lineSets(words, n)){ const ws = ls.map(l => c.measureText(l).width), mx = Math.max(...ws), df = mx - Math.min(...ws); if(mx <= MW && (mx < bw - 1 || (Math.abs(mx - bw) <= 1 && df < bd))){ best = ls; bw = mx; bd = df; } }
+      if(best) return {lines: best, size};
+    }
+  }
+  // A very long word: break by characters at the smallest size
+  c.font = `400 36px ${SERIF}`; const lines = []; let cur = '';
+  for(const ch of text){ if(c.measureText(cur + ch).width > MW){ lines.push(cur); cur = ch.trim(); } else cur += ch; }
+  if(cur) lines.push(cur);
+  return {lines: lines.slice(0,3), size: 36};
+}
+/* "Merry Christmas" is drawn from merry-christmas.png: IvyPresto Display Bold, rendered at 2x (116px) and tinted per card.
+   This keeps it in Ivy Presto even where Adobe Fonts can't load. adv = advance width at 58px; asc/left = baseline and left offset in the image. */
+const MC = {k: 2, adv: 438.25, asc: 93, left: 3, img: null, cache: {}};
+function mcTint(col){
+  if(!MC.img) return null;
+  if(!MC.cache[col]){ const t = document.createElement('canvas'); t.width = MC.img.naturalWidth; t.height = MC.img.naturalHeight; const x = t.getContext('2d'); x.drawImage(MC.img, 0, 0); x.globalCompositeOperation = 'source-in'; x.fillStyle = col; x.fillRect(0, 0, t.width, t.height); MC.cache[col] = t; }
+  return MC.cache[col];
+}
+function drawCard(c, d, scene, to, from, msg){
+  const X = 84, MW = W - 2*X, cx = W/2, k = scene.naturalWidth / W;
+  c.fillStyle = d.paper; c.fillRect(0,0,W,1350);
+  c.save(); c.beginPath(); c.roundRect(48,46,984,700,30); c.clip(); c.drawImage(scene,0,0,W*k,768*k,48,46,984,700); c.restore();
+  const lg = logos[d.logo], lw = 164, lh = lw * lg.height / lg.width, ly = 1350 - 64 - lh;
+  c.textAlign = 'center'; c.textBaseline = 'alphabetic';
+  const {lines: best, size: bs} = layoutBody(c, msg || DEFAULT_MSG, MW), bodyFont = `400 ${bs}px ${SERIF}`;
+  const ns = fit(c, to + ',', `italic 400 #px ${SERIF}`, 86, 40, MW), nameFont = c.font;
+  const love = from ? `Love, ${from}` : '';
+  if(love) fit(c, love, `italic 400 #px ${SERIF}`, 38, 24, MW); const loveFont = c.font;
+  const g = {name: ns*.72, nb: 20 + bs, line: Math.round(bs*1.16), bd: 58, dm: 72, ml: love ? 54 : 0};
+  const hBlock = g.name + g.nb + g.line*(best.length-1) + g.bd + g.dm + g.ml;
+  const top = 746, room = ly - top;
+  let y = top + (room - hBlock)/2 + g.name;
+  c.fillStyle = d.ink; c.font = nameFont; c.fillText(to + ',', cx, y);
+  c.font = bodyFont; y += g.nb;
+  best.forEach((l,i) => c.fillText(l, cx, y + i*g.line)); y += g.line*(best.length-1) + g.bd - 14;
+  c.strokeStyle = d.acc; c.lineWidth = 2; c.globalAlpha = .8;
+  c.beginPath(); c.moveTo(cx-120,y); c.lineTo(cx-26,y); c.moveTo(cx+26,y); c.lineTo(cx+120,y); c.stroke(); c.globalAlpha = 1;
+  c.fillStyle = d.acc; c.beginPath(); for(let i=0;i<10;i++){ const a=-Math.PI/2+i*Math.PI/5, rr=i%2?5:13; c.lineTo(cx+rr*Math.cos(a), y+rr*Math.sin(a)); } c.closePath(); c.fill();
+  y += 14 + g.dm;
+  const mc = mcTint(d.acc);
+  if(mc) c.drawImage(mc, cx - MC.adv/2 - MC.left/MC.k, y - MC.asc/MC.k, mc.width/MC.k, mc.height/MC.k);
+  else { c.font = `700 58px ${SERIF}`; c.fillText('Merry Christmas', cx, y); }
+  if(love){ y += g.ml; c.fillStyle = d.ink; c.globalAlpha = .82; c.font = loveFont; c.fillText(love, cx, y); c.globalAlpha = 1; }
+  c.drawImage(lg, cx - lw/2, ly, lw, lh);
+  c.strokeStyle = d.acc; c.globalAlpha = .45; c.lineWidth = 2; c.beginPath(); c.roundRect(22,22,W-44,1350-44,22); c.stroke(); c.globalAlpha = 1;
+  c.textAlign = 'start';
+}
+async function paint(canvas, i, to, useFull){
+  const d = D[i], scene = await (useFull ? full(d) : small(d));
+  const c = canvas.getContext('2d'); c.setTransform(canvas.width/W,0,0,canvas.width/W,0,0); drawCard(c, d, scene, to, '', DEFAULT_MSG);
+}
+
+const cv = $('cv');
+let renderId = 0;
+async function render(){
+  const id = ++renderId, d = D[sel], to = clean($('to').value) || 'You', from = clean($('from').value);
+  $('picked').textContent = ''; const b = document.createElement('b'); b.textContent = d.name; $('picked').append('Card: ', b);
+  $('toCount').textContent = `${$('to').value.length}/22`;
+  const body = currentMsg(), sentence = body.charAt(0).toUpperCase() + body.slice(1);
+  const msg = `Merry Christmas, ${to}! ${sentence}` + (from ? ` Love, ${from}` : '') + (shareLink(d.id) ? `\n\nMake a card for someone who made your house a home: ${shareLink(d.id)}` : '');
+  $('wa').href = 'https://wa.me/?text=' + encodeURIComponent(msg); $('wa').dataset.msg = msg;
+  let scene; try { scene = await full(d); } catch(e) { return; }
+  if(id !== renderId) return;
+  drawCard(cv.getContext('2d'), d, scene, to, from, body);
+  try { $('preview').src = cv.toDataURL('image/png'); cv.toBlob(bl => { if(id === renderId) cardBlob = bl; }, 'image/png'); }
+  catch(e) { cardBlob = null; const c = $('card'); if(!c.contains(cv)){ c.replaceChildren(cv); cv.hidden = false; } }
+}
+const soon = () => { clearTimeout(timer); timer = setTimeout(render, 90); };
+const fileName = () => `Christmas card for ${(clean($('to').value) || 'you').replace(/[^\p{L}\p{N} ]/gu,'').trim() || 'you'}.png`;
+const say = t => { $('status').textContent = t; };
+function pick(i, via){ sel = i; for(const x of $('grid').children) x.setAttribute('aria-pressed', +x.dataset.i === i); try { localStorage.setItem('omh-xmas-card', D[i].id); } catch(err) {} track('card_design_selected', {design: D[i].id, via}); render(); }
+
+$('grid').addEventListener('click', e => { const b = e.target.closest('button'); if(b) pick(+b.dataset.i, 'picker'); });
+$('grid').addEventListener('keydown', e => {
+  if(!['ArrowLeft','ArrowRight'].includes(e.key)) return;
+  const vis = [...$('grid').children].filter(b => !b.hidden), k = vis.findIndex(b => +b.dataset.i === sel);
+  const n = vis[(k + (e.key === 'ArrowRight' ? 1 : vis.length - 1)) % vis.length]; n.focus(); pick(+n.dataset.i, 'keyboard'); e.preventDefault();
+});
+$('chips').addEventListener('click', e => {
+  const b = e.target.closest('button'); if(!b) return; const f = b.dataset.f;
+  for(const x of $('chips').children) x.setAttribute('aria-pressed', x === b);
+  for(const x of $('grid').children) x.hidden = f !== 'all' && !D[+x.dataset.i].tags.includes(f);
+  track('card_filter', {filter: f});
+});
+/* Card order: D keeps same-colour cards apart in the 5- and 3-column grids. The 2-column phone gallery needs a different order to do the same. */
+const PHONE_ORDER = ['dinner','baking','door','sofa','shoes','corridor','globe','mugs','parol','village','shop','gift','windows','tree','ornament'];
+const phoneMq = matchMedia('(max-width:560px)');
+function arrangeGallery(){
+  const g = $('gallery'), figs = [...g.children];
+  const order = phoneMq.matches ? PHONE_ORDER.map(id => D.findIndex(d => d.id === id)) : D.map((d,i) => i);
+  order.forEach(i => g.appendChild(figs.find(f => +f.querySelector('canvas').dataset.g === i)));
+}
+arrangeGallery(); phoneMq.addEventListener?.('change', arrangeGallery);
+$('gallery').addEventListener('click', e => {
+  const b = e.target.closest('button[data-use]'); if(!b) return;
+  for(const x of $('chips').children) x.setAttribute('aria-pressed', x.dataset.f === 'all');
+  for(const x of $('grid').children) x.hidden = false;
+  pick(+b.dataset.use, 'gallery'); $('make').scrollIntoView({behavior:'smooth'}); setTimeout(() => $('to').focus({preventScroll:true}), 500);
+});
+$('to').addEventListener('input', () => { if(!named){ named = true; track('card_name_added'); } soon(); });
+$('from').addEventListener('input', soon);
+$('social').addEventListener('click', e => { const a = e.target.closest('a[data-network]'); if(a) track('card_social_click', {network: a.dataset.network}); });
+$('valuation').addEventListener('click', () => track('valuation_click', {placement: 'card_panel'}));
+
+/* Message picker. Analytics records which preset was picked, or "own"; never the words. */
+function currentMsg(){ if(msgSel === 'own'){ const t = clean($('own').value); return t || DEFAULT_MSG; } return (MSGS.find(m => m.id === msgSel) || MSGS[0]).text; }
+$('msgs').innerHTML = MSGS.map(m => `<label><input type="radio" name="msg" value="${m.id}"${m.id === msgSel ? ' checked' : ''}><span>${esc(m.text.charAt(0).toUpperCase() + m.text.slice(1))}</span></label>`).join('')
+  + `<label><input type="radio" name="msg" value="own"><span class="own">Write your own</span></label>`;
+$('msgs').addEventListener('change', e => {
+  if(e.target.name !== 'msg') return; msgSel = e.target.value;
+  $('ownWrap').hidden = msgSel !== 'own'; if(msgSel === 'own') $('own').focus();
+  track('card_message_selected', {message: msgSel}); render();
+});
+$('own').addEventListener('input', () => { $('ownCount').textContent = `${$('own').value.length}/90`; soon(); });
+
+/* Web Share only works where the page is allowed to use it (not inside some embedded frames). Elsewhere the link opens WhatsApp with the message. */
+const shareAllowed = !(document.featurePolicy && document.featurePolicy.allowsFeature && !document.featurePolicy.allowsFeature('web-share'));
+{ /* Say up front when WhatsApp will get the message only, so nobody expects the picture to be attached */
+  let framed = true; try { framed = window.top !== window.self; } catch(e) {}
+  const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  const note = framed ? 'In this preview, WhatsApp opens with the message only. Save the card first, then attach it in the chat. On the live site, phones attach the card for you.'
+    : (!isMobile ? 'On a computer, WhatsApp opens with the message only. Save the card first, then attach it in the chat.' : '');
+  if(note){ $('shareNote').textContent = note; $('shareNote').hidden = false; }
+}
+function offerLink(text){
+  $('status').textContent = text + ' ';
+  const a = document.createElement('a'); a.href = $('wa').href; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Open WhatsApp with the message';
+  a.style.fontWeight = '700'; a.style.color = 'var(--green)';
+  a.addEventListener('click', () => track('card_whatsapp_click', {design: D[sel].id, method:'fallback_link'}));
+  $('status').append(a);
+}
+$('wa').addEventListener('click', async e => {
+  const design = D[sel].id;
+  const mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if(!shareAllowed || !mobile || !cardBlob || !navigator.canShare){
+    track('card_whatsapp_click', {design, method:'text_link'});
+    say(mobile ? 'WhatsApp is opening with your message. Save the card first if you want to attach it.' : 'WhatsApp is opening with your message. Save the card, then attach it in the chat.');
+    return;
+  }
+  const file = new File([cardBlob], fileName(), {type:'image/png'});
+  if(!navigator.canShare({files:[file]})){ track('card_whatsapp_click', {design, method:'text_link'}); return; }
+  e.preventDefault();
+  track('card_whatsapp_click', {design, method:'share_sheet'});
+  try { await navigator.share({files:[file], text:$('wa').dataset.msg}); track('card_shared', {design}); say('Sent. Merry Christmas!'); }
+  catch(err) { if(err.name !== 'AbortError') offerLink('Your phone didn\u2019t open the share menu.'); }
+});
+let dl = null;
+window.claude?.use?.('downloads').then(x => { dl = x; }).catch(() => {});
+$('save').addEventListener('click', async () => {
+  if(!cardBlob){ say('Long-press the card to save it.'); return; }
+  const design = D[sel].id;
+  if(dl){
+    try { await dl.save({filename:fileName(), data:cardBlob}); track('card_saved', {design}); say('Card saved.'); }
+    catch(err) { say(err && err.code === 'declined' ? 'Not saved.' : 'Saving isn’t available here. Long-press the card to save it.'); }
+    return;
+  }
+  try { const a = document.createElement('a'); a.href = URL.createObjectURL(cardBlob); a.download = fileName(); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); track('card_saved', {design}); say('Card saved.'); }
+  catch(err) { say('Long-press the card to save it.'); }
+});
+
+(async () => {
+  const waitFonts = () => Promise.race([Promise.all([`italic 400 86px ${SERIF}`, `400 50px ${SERIF}`, `700 58px ${SERIF}`, '700 16px "Plus Jakarta Sans"'].map(f => document.fonts.load(f))), new Promise(ok => setTimeout(ok, 2500))]);
+  try { await waitFonts(); } catch(e) {}
+  const [o,w] = await Promise.all([img('logo-orange.png'), img('logo-white.png')]);
+  try { MC.img = await img('merry-christmas.png'); } catch(e) {}
+  logos = {o, w};
+  render();
+  const heroIdx = ['windows','dinner','gift'].map(id => D.findIndex(d => d.id === id));
+  const heroNames = ['Ah Ma','Mum','Jenny'];
+  const paintHero = () => {};
+  paintHero();
+  const gs = [...document.querySelectorAll('#gallery canvas')], done = new Set();
+  const paintG = g => { const i = +g.dataset.g; done.add(i); paint(g, i, SAMPLE[i], false); };
+  if('IntersectionObserver' in window){
+    const io = new IntersectionObserver(es => es.forEach(en => { if(en.isIntersecting){ io.unobserve(en.target); paintG(en.target); } }), {rootMargin:'400px'});
+    gs.forEach(g => io.observe(g));
+  } else gs.forEach(paintG);
+  document.fonts.addEventListener?.('loadingdone', () => { render(); paintHero(); gs.forEach(g => { if(done.has(+g.dataset.g)) paintG(g); }); });
+  track('card_page_ready');
+})();
+}
+</script>
+</body>
+</html>
