@@ -343,6 +343,11 @@ footer{background:#1B2427;color:#BFC7CA;padding:44px 0 36px;font-size:14px}
 footer .in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px}
 footer img{height:24px;width:auto;margin-bottom:14px}
 footer p{margin:0;max-width:62ch}
+footer .co{font-style:normal;display:flex;flex-direction:column;gap:4px;max-width:64ch;line-height:1.5}
+footer .co strong{color:#fff;font-size:15px}
+footer .co .cty{color:#fff;font-weight:700;letter-spacing:.06em;font-size:12px;margin-top:2px}
+footer .co a{color:#BFC7CA;text-decoration:none;width:fit-content}
+footer .co a:hover{color:#F7B48F}
 footer .links{display:flex;flex-wrap:wrap;gap:12px 24px;align-content:start;justify-content:flex-end}
 footer .links a{color:#fff;text-decoration:none;font-weight:600}
 footer .links a:hover{color:#F7B48F}
@@ -369,7 +374,14 @@ footer .base{grid-column:1/-1;border-top:1px solid #2E2723;padding-top:18px;disp
   <div class="in">
     <div>
       <img src="logo-white.png" alt="Ohmyhome">
-      <p>Ohmyhome is a one-stop-shop property technology platform, operating in Singapore, Malaysia and the Philippines, that provides end-to-end property solutions and services for buying, selling, renting, renovating, and managing properties.</p>
+      <address class="co">
+        <strong>Ohmyhome Pte. Ltd.</strong>
+        <span class="cty">SINGAPORE</span>
+        <span>CEA License No. L3010739Z</span>
+        <span>211 Henderson Road, #02-04 Henderson Industrial Building Singapore 159552</span>
+        <a href="tel:+6597559283">+65 9755 9283</a>
+        <a href="mailto:hello@ohmyhome.com">hello@ohmyhome.com</a>
+      </address>
     </div>
     <div class="links">
       <a href="#make">Make a card</a>
