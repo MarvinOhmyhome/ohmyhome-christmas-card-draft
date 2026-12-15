@@ -429,14 +429,14 @@ if(!CanvasRenderingContext2D.prototype.roundRect){ CanvasRenderingContext2D.prot
 const SERIF = '"ivypresto-display", "IvyPresto Display", Fraunces, Georgia, serif';
 const W = 1080;
 const D = [
-  {id:'dinner', name:'Christmas dinner by candlelight', paper:'#11301F', ink:'#FFF6EC', acc:'#F2C46B', logo:'w', tags:['home']},
-  {id:'baking', name:'Baking together', paper:'#E86225', ink:'#FFFFFF', acc:'#FFE7C2', logo:'w', tags:['orange','home']},
   {id:'sofa', name:'Sofa full of cousins', paper:'#FFF6EC', ink:'#1F1A17', acc:'#C24E17', logo:'o', tags:['home']},
+  {id:'corridor', name:'Neighbours down the corridor', paper:'#1E1C40', ink:'#FFF6EC', acc:'#F2C46B', logo:'w', tags:['night']},
+  {id:'dinner', name:'Christmas dinner by candlelight', paper:'#11301F', ink:'#FFF6EC', acc:'#F2C46B', logo:'w', tags:['home']},
   {id:'door', name:'The orange front door', paper:'#C24E17', ink:'#FFFFFF', acc:'#FFE7C2', logo:'w', tags:['orange','door']},
   {id:'mugs', name:'Two mugs, one heart', paper:'#FFFFFF', ink:'#1F1A17', acc:'#C24E17', logo:'o', tags:['orange','home']},
   {id:'globe', name:'Home in a snow globe', paper:'#B9461A', ink:'#FFFFFF', acc:'#FFD98A', logo:'w', tags:['orange']},
-  {id:'corridor', name:'Neighbours down the corridor', paper:'#1E1C40', ink:'#FFF6EC', acc:'#F2C46B', logo:'w', tags:['night']},
   {id:'shoes', name:'Shoes at the door', paper:'#1F5A43', ink:'#FFFFFF', acc:'#F2B84B', logo:'w', tags:['home','door']},
+  {id:'baking', name:'Baking together', paper:'#E86225', ink:'#FFFFFF', acc:'#FFE7C2', logo:'w', tags:['orange','home']},
   {id:'parol', name:'The parol in the window', paper:'#2A1B3D', ink:'#FFFFFF', acc:'#F2B84B', logo:'w', tags:['night']},
   {id:'village', name:'A little Christmas village', paper:'#E86225', ink:'#FFFFFF', acc:'#FFF0D6', logo:'w', tags:['orange','home']},
   {id:'gift', name:'A gift on the doorstep', paper:'#FFF6EC', ink:'#1F1A17', acc:'#C8402F', logo:'o', tags:['door']},
@@ -579,7 +579,7 @@ $('chips').addEventListener('click', e => {
   track('card_filter', {filter: f});
 });
 /* Card order: D keeps same-colour cards apart in the 5- and 3-column grids. The 2-column phone gallery needs a different order to do the same. */
-const PHONE_ORDER = ['dinner','baking','door','sofa','shoes','corridor','globe','mugs','parol','village','shop','gift','windows','tree','ornament'];
+const PHONE_ORDER = ['sofa','baking','door','dinner','shoes','corridor','globe','mugs','parol','village','shop','gift','windows','tree','ornament'];
 const phoneMq = matchMedia('(max-width:560px)');
 function arrangeGallery(){
   const g = $('gallery'), figs = [...g.children];
