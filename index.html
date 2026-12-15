@@ -610,14 +610,13 @@ $('msgs').addEventListener('change', e => {
 $('own').addEventListener('input', () => { $('ownCount').textContent = `${$('own').value.length}/90`; soon(); });
 
 /* Web Share only works where the page is allowed to use it (not inside some embedded frames). Elsewhere the link opens WhatsApp with the message. */
-const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
 const shareAllowed = (() => { let framed = true; try { framed = window.top !== window.self; } catch(e) {} return !(framed && document.featurePolicy && document.featurePolicy.allowsFeature && !document.featurePolicy.allowsFeature('web-share')); })();
 { /* Say up front when WhatsApp will get the message only, so nobody expects the picture to be attached */
   let framed = true; try { framed = window.top !== window.self; } catch(e) {}
   const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
   const note = framed ? 'In this preview, WhatsApp opens with the message only. Save the card first, then attach it in the chat. On the live site, phones attach the card for you.'
     : (!isMobile ? 'On a computer, WhatsApp opens with the message only. Save the card first, then attach it in the chat.'
-      : (isIOS ? 'On iPhone, the card is shared first and your message is copied. In WhatsApp, paste it as the caption before you tap Send.' : ''));
+      : '');
   if(note){ $('shareNote').textContent = note; $('shareNote').hidden = false; }
 }
 function offerLink(text){
@@ -639,10 +638,8 @@ $('wa').addEventListener('click', async e => {
   if(!navigator.canShare({files:[file]})){ track('card_whatsapp_click', {design, method:'text_link'}); return; }
   e.preventDefault();
   track('card_whatsapp_click', {design, method:'share_sheet'});
-  /* iPhone (WebKit) drops the picture when text is shared with it, so on iOS share the card alone and copy the message for the caption. */
   const msg = $('wa').dataset.msg;
-  if(isIOS){ try { navigator.clipboard && navigator.clipboard.writeText(msg).catch(() => {}); } catch(e) {} }
-  try { await navigator.share(isIOS ? {files:[file]} : {files:[file], text:msg}); track('card_shared', {design}); say(isIOS ? 'Card shared. Your message was copied, so paste it as the caption if you haven\u2019t yet. Merry Christmas!' : 'Sent. Merry Christmas!'); }
+  try { await navigator.share({files:[file], text:msg}); track('card_shared', {design}); say('Sent. Merry Christmas!'); }
   catch(err) { if(err.name !== 'AbortError') offerLink('Your phone didn\u2019t open the share menu.'); }
 });
 let dl = null;
